@@ -19,3 +19,6 @@ Las corridas del blog automático registran aquí cada pregunta que convirtieron
 | 2026-12-11 | nado / snorkel con lobos marinos la paz → ¿son peligrosos los lobos marinos? ¿muerden? | son-peligrosos-los-lobos-marinos / are-sea-lions-dangerous | #229 | Sí (fusionado a main) |
 | 2026-12-11 | diving la paz or cabo pulmo | bucear-en-la-paz-o-cabo-pulmo / diving-la-paz-or-cabo-pulmo | #229 | Sí (fusionado a main) |
 | 2026-12-11 | snorkel isla espiritu santo → pulpos, morenas y nudibranquios (tema pendiente del mapa) | pulpos-morenas-y-nudibranquios-de-la-paz / octopus-moray-eels-and-nudibranchs-in-la-paz | #229 | Sí (fusionado a main) |
+| 2026-12-12 | nado con orcas la paz / tour orcas la paz / orca swimming la paz / can you swim with orcas | se-puede-nadar-con-orcas-en-la-paz / can-you-swim-with-orcas-in-la-paz | #230 | Sí (fusionado a main) |
+| 2026-12-12 | barcos hundidos de La Paz: Salvatierra, Fang Ming (tema pendiente del mapa, ligado a búsquedas de buceo) | barcos-hundidos-de-la-paz-salvatierra-fang-ming / la-paz-shipwrecks-salvatierra-fang-ming | #230 | Sí (fusionado a main) |
+| 2026-12-12 | áreas naturales protegidas de BCS (tema pendiente del mapa, ligado a búsquedas de Espíritu Santo, Balandra y Cabo Pulmo) | areas-naturales-protegidas-de-baja-california-sur / protected-natural-areas-of-baja-california-sur | #230 | Sí (fusionado a main) |
