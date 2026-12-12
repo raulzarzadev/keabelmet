@@ -83,7 +83,7 @@ Leyenda: ✅ publicado · ⏳ pendiente
 | ✅ | ¿Cuánto cuesta certificarse PADI Open Water en La Paz? | PADI |
 | ✅ | Snorkel vs. buceo: ¿cuál elegir? | — |
 | ✅ | Buceo en Cabo Pulmo: guía completa | Aburto-Oropeza et al. 2011 |
-| ⏳ | Barcos hundidos de La Paz (Salvatierra, Fang Ming) | buscar |
+| ✅ | Barcos hundidos de La Paz (Salvatierra, Fang Ming) | Sánchez-Caballero et al. 2021, 2024; CONANP 2014 (lote automático 2026-12-12) |
 | ✅ | ¿Qué es un safari marino? | Palacios et al. 2023; Flores-Ramírez et al. 1996; NOM-131 |
 | ✅ | Tour a Espíritu Santo: qué incluye y cómo elegir operador | UNESCO; Conanp; NOM-09-TUR-2002 |
 | ✅ | Buceo en La Paz: los sitios más famosos | Labrada-Martagón et al. 2005; Villalobos et al. 2021; Barjau-González et al. 2016 |
@@ -128,7 +128,7 @@ Leyenda: ✅ publicado · ⏳ pendiente
 | ✅ | Cabo Pulmo: el arrecife que volvió a la vida | Aburto-Oropeza et al. 2011 |
 | ✅ | ¿Por qué el tiburón ballena está en peligro? | UICN; Womersley et al. 2022 |
 | ✅ | El Niño y La Niña: cómo cambian la fauna del Golfo | Ornelas et al. 2026 |
-| ⏳ | Áreas naturales protegidas de BCS explicadas | Conanp |
+| ✅ | Áreas naturales protegidas de BCS explicadas | Fichas SIMEC de la CONANP; LGEEPA (lote automático 2026-12-12) |
 | ✅ | Turismo responsable con fauna: el código Keabelmet | NOM-171; NOM-131; Conanp |
 | ✅ | Fotoidentificación: cómo los científicos reconocen a cada animal | Ramírez-Macías et al. 2012 |
 | ✅ | La vaquita marina: lo que hay que saber | Jaramillo-Legorreta et al. 2017, 2019; Robinson et al. 2022; López-Arzate et al. 2026 |
@@ -331,3 +331,15 @@ Del reporte `docs/busquedas/2026-12-11-06h.md` (rama `claude/datos-busquedas`): 
 | pulpos-morenas-nudibranquios | Pulpos, morenas y nudibranquios en los arrecifes de La Paz | CONANP 2014 (listado de especies y reglas); Hendrickx et al. 2007; Domínguez-Contreras et al. 2013, 2018; Pliego-Cárdenas et al. 2011; How et al. 2017; Strand 1988; Mehta & Wainwright 2007; Bertsch & Smith 1973; Faulkner & Ghiselin 1983; Trench et al. 1969; Solís-Marín et al. 1997; Rodríguez-Villalobos et al. 2021 |
 
 Notas: ningún estudio mide por qué un lobo marino se acerca a un buzo; el artículo lo dice así y solo cita lo que se sabe del juego en los otáridos. La serie de mordidas es de San Francisco (no de La Paz). No hay fotos de pulpos, morenas ni nudibranquios en el repo: ese artículo usa solo fotos reales de Espíritu Santo. En los nudibranquios no se nombran *Chromodoris norrisi*, *C. marislae* ni *Hypselodoris ghiselini* porque su taxonomía cambió en WoRMS. El refresh obligatorio de $600 MXN se menciona solo para Cabo Pulmo.
+
+## Lote automático 2026-12-12
+
+Del reporte `docs/busquedas/2026-12-12-06h.md` (rama `claude/datos-busquedas`): "¿Se puede nadar con orcas en La Paz o La Ventana?" (hueco en los reportes del 9 al 12 de diciembre; autocompletado en dos idiomas: "nado con orcas la paz", "tour orcas la paz", "orca swimming la paz", "can you swim with orcas"). Los demás huecos de esa lista o ya tenían artículo (temporada de tiburón ballena 2026-27, agua en diciembre, Cabo Pulmo y tiburón toro) o no tienen fuentes científicas (traslados, reddit, precios), así que se completó con dos temas pendientes del mapa ligados a las búsquedas de buceo, Espíritu Santo, Balandra y Cabo Pulmo: barcos hundidos y áreas naturales protegidas. Fuentes nuevas en `constants/blog/fuentes-auto.ts` (`A`). Antichi et al. 2026 y Sánchez-Caballero et al. 2024, contra el texto completo; el programa de manejo de Espíritu Santo (2014), las fichas SIMEC y la LGEEPA, contra el documento oficial; el resto, con metadatos en Crossref y lo citado comprobado contra el resumen (OpenAlex/PubMed).
+
+| id | Pregunta | Fuentes clave |
+|---|---|---|
+| nadar-con-orcas | ¿Se puede nadar con orcas en La Paz o La Ventana? | Antichi et al. 2026 (plan de manejo de la Semarnat 2025-2026); Pancaldi et al. 2024, 2026; Higuera-Rivas et al. 2025; Lara-Lizardi et al. 2025; Pitman et al. 2023; Pagel et al. 2017 |
+| barcos-hundidos-la-paz | Barcos hundidos de La Paz (Salvatierra, Fang Ming, Lapas 03, C-59) | Sánchez-Caballero et al. 2024, 2021; CONANP 2014 (Subzona de Uso Público Arrecifes Artificiales); Bracho-Villavicencio et al. 2023 |
+| areas-naturales-protegidas-bcs | ¿Qué áreas naturales protegidas hay en BCS y qué significa cada categoría? | LGEEPA (arts. 46, 48, 50, 54); fichas SIMEC de la CONANP (10 áreas); CONANP 2014 (reglas del Parque Nacional Espíritu Santo) |
+
+Notas: el plan de manejo del nado con orcas solo se conoce por el resumen de Antichi et al. 2026 (no se leyó el documento de la Semarnat) y cubre la temporada 2025-2026, que terminó el 31 de julio de 2026; el artículo no afirma que exista un plan vigente y no dice que Keabelmet ofrezca nado con orcas (el sitio dice que se observan desde la lancha). El programa de manejo fecha la instalación de los tres barcos-arrecife en 1999 y Sánchez-Caballero et al. 2024 fecha el C-59 en 2004: el artículo muestra ambas. No hay fotos de barcos hundidos en el repo: se usan fotos reales de buceo en Espíritu Santo y La Paz con pies de foto que no dicen que sean barcos. La tabla de ANP no pretende ser exhaustiva ("principales"); la página del compendio de Semarnat no abrió por TLS y la de UNESCO estaba detrás de Cloudflare, así que las designaciones (Ramsar, Patrimonio Mundial, MaB, Lista Verde) se citan solo como las reporta la ficha SIMEC.

@@ -175,6 +175,9 @@ import { tiburonBallenaEtico } from "./posts/tiburon-ballena-etico"
 import { lobosMarinosPeligrosos } from "./posts/lobos-marinos-peligrosos"
 import { buceoLaPazOCaboPulmo } from "./posts/buceo-la-paz-o-cabo-pulmo"
 import { pulposMorenasNudibranquios } from "./posts/pulpos-morenas-nudibranquios"
+import { nadarConOrcas } from "./posts/nadar-con-orcas"
+import { barcosHundidosLaPaz } from "./posts/barcos-hundidos-la-paz"
+import { areasNaturalesProtegidasBcs } from "./posts/areas-naturales-protegidas-bcs"
 
 /**
  * Todos los artículos del blog. Cada artículo vive en su propio archivo en
@@ -356,6 +359,9 @@ const basePosts: BlogPost[] = [
 	lobosMarinosPeligrosos,
 	buceoLaPazOCaboPulmo,
 	pulposMorenasNudibranquios,
+	nadarConOrcas,
+	barcosHundidosLaPaz,
+	areasNaturalesProtegidasBcs,
 ]
 
 /** Artículos con sus traducciones (fr, de, it, ca) ya adjuntas cuando existen. */
